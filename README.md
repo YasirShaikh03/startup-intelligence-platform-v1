@@ -184,7 +184,80 @@ MIT — do whatever you want with it.
 
 *Built for Indian founders and street entrepreneurs. If this helped you, star the repo.*
 
-## Author
 
-Yasir Shaikh
-GitHub: https://github.com/YasirShaikh03
+### 🔥 Advanced Version (Pro)
+
+👉 **GitHub Repository:**
+https://github.com/YasirShaikh03/startup-risk-analyzer
+
+👉 **Live Website:**
+https://yasirshaikh03.github.io/startup-risk-analyzer/
+
+---
+
+### 💡 What Makes It High-Level?
+
+* 🤖 AI-powered startup idea analysis
+* 🧠 Intelligent **startup idea generation system**
+* 📊 Risk evaluation & scoring
+* 📈 Data visualization (charts & insights)
+* ⚡ Fast, interactive web interface
+* 🆔 Unique startup identity tracking (advanced feature)
+
+---
+
+### 🧠 Why This Matters
+
+This is not just a basic project — it simulates how real-world investors and founders evaluate startup ideas using structured logic and intelligent analysis.
+
+---
+
+# 🎓🚀 AI Startup Risk Analyzer — Mini Project & Hackathon
+
+This project was developed as part of my **Semester 6 Mini Project (B.E. Electronics & Computer Science)** and is also suitable for **hackathon-level problem solving**, focusing on intelligent startup evaluation and idea generation.
+
+---
+
+## 📌  AI Startup Risk Analyzer
+
+AI-Based Startup Risk Analyzer and Idea Generation System
+
+---
+
+## 💡 Problem Statement
+
+Many startup ideas fail due to poor risk assessment, lack of structured validation, and limited access to intelligent decision-making tools. Founders often struggle to evaluate feasibility and generate innovative ideas.
+
+---
+
+## 🧠 Solution
+
+This project provides an **AI-inspired platform** that:
+
+* Analyzes startup ideas
+* Evaluates risks using a scoring mechanism
+* Generates new startup ideas
+* Provides structured insights for decision-making
+
+---
+
+## ⚙️ Key Features
+
+* 🤖 Startup idea analysis system
+* 💡 Intelligent idea generation
+* 📊 Risk scoring & evaluation
+* 📈 Data visualization (charts & insights)
+* ⚡ Fast and interactive web interface
+* 🆔 Unique startup identity tracking (advanced concept)
+
+---
+
+## 🌐 Project Links
+
+🔗 **GitHub Repository:**
+https://github.com/YasirShaikh03/startup-risk-analyzer
+
+🚀 **Live Demo:**
+https://yasirshaikh03.github.io/startup-risk-analyzer/
+
+---
